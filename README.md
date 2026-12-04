@@ -4,7 +4,6 @@ PocketAI is an on-device personal phone operator powered by **Needle 3** (`cactu
 
 ---
 
-
 ## Complete Capabilities Matrix
 
 | Category | Voice / Text Commands | Android Execution Mechanism |
